@@ -76,6 +76,3 @@ All employee names and figures are **synthetic** and used for portfolio demonstr
 
 ## License
 For educational and portfolio demonstration purposes.
-
-## License
-For educational and portfolio demonstration purposes.
